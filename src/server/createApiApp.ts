@@ -3,6 +3,7 @@ import type { Movie, RecAlgorithmMode, ViewerProfile } from '../shared/types.ts'
 import {
   fetchKinopoiskCollection,
   fetchKinopoiskFilmDetail,
+  filterMasterPlaylistMaxBandwidth,
   hydrateMovieFromKinopoisk,
   importKinopoiskFilmToMovie,
   isAllowedYandexStreamUrl,
@@ -474,13 +475,15 @@ export function createApiApp(options: { runtime?: 'node' | 'netlify' } = {}) {
         res.status(404).json({ error: 'Видеопоток трейлера не найден' });
         return;
       }
-      const upstream = await fetch(masterUrl);
+      const upstream = await fetch(masterUrl, { signal: AbortSignal.timeout(5000) });
       if (!upstream.ok) {
-        res.status(502).json({ error: 'Ошибка загрузки HLS-плейлиста' });
+        res.status(502).json({ error: `Ошибка загрузки HLS-плейлиста (${upstream.status})` });
         return;
       }
-      const text = await upstream.text();
-      const rewritten = rewriteM3u8Playlist(text, upstream.url || masterUrl);
+      const rawText = await upstream.text();
+      const cappedText =
+        runtime === 'netlify' ? filterMasterPlaylistMaxBandwidth(rawText, 3_200_000) : rawText;
+      const rewritten = rewriteM3u8Playlist(cappedText, upstream.url || masterUrl);
       res.setHeader('Content-Type', 'application/vnd.apple.mpegurl; charset=utf-8');
       res.setHeader('Cache-Control', 'public, max-age=180');
       res.send(rewritten);

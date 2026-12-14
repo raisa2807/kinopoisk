@@ -443,6 +443,36 @@ export function isAllowedYandexStreamUrl(rawUrl: string): boolean {
   }
 }
 
+async function extractHlsFromWidgetUrl(wUrl: string): Promise<string> {
+  const resp = await fetch(wUrl, {
+    signal: AbortSignal.timeout(4500),
+    headers: {
+      'User-Agent':
+        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+      Accept: 'text/html,application/xhtml+xml',
+      'Accept-Language': 'ru-RU,ru;q=0.9,en-US;q=0.8',
+      Referer: 'https://www.kinopoisk.ru/',
+    },
+  });
+  if (!resp.ok) {
+    throw new Error(`Widget HTTP ${resp.status}`);
+  }
+  const html = await resp.text();
+  let decoded = html;
+  try {
+    decoded = decodeURIComponent(html);
+  } catch {
+    // Use raw html if malformed percent encoding exists outside stream URL
+  }
+  const match =
+    decoded.match(/https:\/\/(?:strm\.yandex\.ru|[a-z0-9-]+\.strm\.yandex\.(?:ru|net))\/[^"'\s<>]+?master\.m3u8[^"'\s<>]*/) ||
+    html.match(/https:\/\/(?:strm\.yandex\.ru|[a-z0-9-]+\.strm\.yandex\.(?:ru|net))\/[^"'\s<>%]+?master\.m3u8[^"'\s<>%]*/);
+  if (match && isAllowedYandexStreamUrl(match[0])) {
+    return match[0];
+  }
+  throw new Error('Master HLS URL not found in widget HTML');
+}
+
 export async function resolveKinopoiskHlsMasterUrl(kpId: number): Promise<string | null> {
   const cacheKey = `hls_master:${kpId}`;
   const cached = getCached<string>(cacheKey);
@@ -460,36 +490,48 @@ export async function resolveKinopoiskHlsMasterUrl(kpId: number): Promise<string
       }
     });
 
-  for (const wUrl of widgetUrls.slice(0, 4)) {
-    try {
-      const resp = await fetch(wUrl, {
-        headers: {
-          'User-Agent':
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
-          Accept: 'text/html,application/xhtml+xml',
-        },
-      });
-      if (!resp.ok) continue;
-      const html = await resp.text();
-      let decoded = html;
-      try {
-        decoded = decodeURIComponent(html);
-      } catch {
-        // Use raw html if malformed percent encoding exists outside stream URL
+  if (widgetUrls.length === 0) return null;
+
+  try {
+    const resolved = await Promise.any(widgetUrls.slice(0, 3).map(u => extractHlsFromWidgetUrl(u)));
+    cache.set(cacheKey, { data: resolved, expiresAt: Date.now() + 5 * 60 * 1000 });
+    return resolved;
+  } catch {
+    return null;
+  }
+}
+
+export function filterMasterPlaylistMaxBandwidth(playlistText: string, maxBps = 3_200_000): string {
+  const lines = playlistText.split(/\r?\n/);
+  const streamIndices: Array<{ infIdx: number; uriIdx: number; bw: number }> = [];
+
+  for (let i = 0; i < lines.length; i++) {
+    const trimmed = lines[i].trim();
+    if (trimmed.startsWith('#EXT-X-STREAM-INF:')) {
+      const bwMatch = trimmed.match(/BANDWIDTH=(\d+)/);
+      const bw = bwMatch ? Number(bwMatch[1]) : 0;
+      let uriIdx = i + 1;
+      while (uriIdx < lines.length && (!lines[uriIdx].trim() || lines[uriIdx].trim().startsWith('#'))) {
+        uriIdx++;
       }
-      const match =
-        decoded.match(/https:\/\/strm\.yandex\.ru\/[^"'\s<>]+?master\.m3u8[^"'\s<>]*/) ||
-        html.match(/https:\/\/strm\.yandex\.ru\/[^"'\s<>%]+?master\.m3u8[^"'\s<>%]*/);
-      if (match && isAllowedYandexStreamUrl(match[0])) {
-        cache.set(cacheKey, { data: match[0], expiresAt: Date.now() + 5 * 60 * 1000 });
-        return match[0];
+      if (uriIdx < lines.length) {
+        streamIndices.push({ infIdx: i, uriIdx, bw });
       }
-    } catch {
-      // Try next widget URL
     }
   }
 
-  return null;
+  const hasSafeStream = streamIndices.some(s => s.bw > 0 && s.bw <= maxBps);
+  if (!hasSafeStream) return playlistText;
+
+  const dropLines = new Set<number>();
+  for (const s of streamIndices) {
+    if (s.bw > maxBps) {
+      dropLines.add(s.infIdx);
+      dropLines.add(s.uriIdx);
+    }
+  }
+
+  return lines.filter((_line, idx) => !dropLines.has(idx)).join('\n');
 }
 
 export function rewriteM3u8Playlist(playlistText: string, baseUrl: string): string {
@@ -525,5 +567,4 @@ export function rewriteM3u8Playlist(playlistText: string, baseUrl: string): stri
     })
     .join('\n');
 }
-
 
