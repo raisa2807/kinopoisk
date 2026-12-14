@@ -1,0 +1,1770 @@
+{
+  "movies": [
+    {
+      "id": "kp_5927239",
+      "kinopoiskId": 5927239,
+      "title": "Голодные игры: Рассвет Жатвы",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "durationMin": 150,
+      "director": "Фрэнсис Лоуренс",
+      "cast": [
+        "Маккенна Грейс",
+        "Дженнифер Лоуренс",
+        "Джозеф Зада"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Фантастика",
+        "Приключения"
+      ],
+      "tags": [
+        "триллер",
+        "фантастика",
+        "приключения",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "Юный Хеймитч должен выжить в кровавой Квартальной бойне. Новый приквел культовой франшизы",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5927239.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/5927239/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.88,
+        0.3,
+        0.88,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "m1",
+      "kinopoiskId": 258687,
+      "title": "Интерстеллар",
+      "originalTitle": "Interstellar",
+      "year": 2014,
+      "durationMin": 169,
+      "director": "Кристофер Нолан",
+      "cast": [
+        "Мэттью Макконахи",
+        "Энн Хэтэуэй",
+        "Джессика Честейн"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 16,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Приключения"
+      ],
+      "tags": [
+        "космос",
+        "черная дыра",
+        "время",
+        "семья",
+        "кинопоиск"
+      ],
+      "popularity": 0.97,
+      "freshness": 0.78,
+      "imdbRating": 8.7,
+      "synopsis": "Отец летит к звёздам ради будущего детей — и всего человечества. Космическая одиссея Кристофера Нолана",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/258687.jpg",
+      "artStyle": {
+        "bgGradient": "from-slate-900 via-blue-950 to-slate-950",
+        "accentColor": "#F2B705",
+        "motif": "orbit"
+      },
+      "latentFactors": [
+        0.96,
+        0.28,
+        0.76,
+        0.65,
+        0.95,
+        0.55
+      ],
+      "trailerUrl": "/api/v1/kinopoisk/trailer/258687/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m2",
+      "kinopoiskId": 370,
+      "title": "Унесённые призраками",
+      "originalTitle": "Sen to Chihiro no kamikakushi",
+      "year": 2001,
+      "durationMin": 124,
+      "director": "Хаяо Миядзаки",
+      "cast": [
+        "Руми Хиираги",
+        "Мию Ирино",
+        "Мари Нацуки"
+      ],
+      "country": "Япония",
+      "ageRating": 18,
+      "genres": [
+        "Приключения",
+        "Фэнтези",
+        "Мультфильм"
+      ],
+      "tags": [
+        "нуар",
+        "расследование",
+        "дождь",
+        "психология",
+        "кинопоиск"
+      ],
+      "popularity": 0.91,
+      "freshness": 0.62,
+      "imdbRating": 8.6,
+      "synopsis": "Девочка должна спасти своих родителей в мире духов. Шедевр Хаяо Миядзаки, фаворит анимационных рейтингов мира",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/370.jpg",
+      "artStyle": {
+        "bgGradient": "from-slate-900 via-slate-800 to-zinc-950",
+        "accentColor": "#D97706",
+        "motif": "grid"
+      },
+      "latentFactors": [
+        0.1,
+        0.97,
+        0.58,
+        0.34,
+        0.85,
+        0.68
+      ],
+      "trailerUrl": "/api/v1/kinopoisk/trailer/370/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m3",
+      "kinopoiskId": 326,
+      "title": "Побег из Шоушенка",
+      "originalTitle": "The Shawshank Redemption",
+      "year": 1994,
+      "durationMin": 142,
+      "director": "Фрэнк Дарабонт",
+      "cast": [
+        "Тим Роббинс",
+        "Морган Фриман",
+        "Боб Гантон"
+      ],
+      "country": "США",
+      "ageRating": 16,
+      "genres": [
+        "Драма"
+      ],
+      "tags": [
+        "надежда",
+        "дружба",
+        "классика",
+        "свобода",
+        "кинопоиск"
+      ],
+      "popularity": 0.99,
+      "freshness": 0.64,
+      "imdbRating": 9.3,
+      "synopsis": "Несправедливо осужденный банкир готовит побег из тюрьмы. Тим Роббинс в выдающейся экранизации Стивена Кинга",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/326.jpg",
+      "artStyle": {
+        "bgGradient": "from-stone-800 via-emerald-950 to-stone-950",
+        "accentColor": "#10B981",
+        "motif": "prism"
+      },
+      "latentFactors": [
+        0.08,
+        0.25,
+        0.98,
+        0.16,
+        0.94,
+        0.84
+      ],
+      "trailerUrl": "/api/v1/kinopoisk/trailer/326/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m4",
+      "kinopoiskId": 328,
+      "title": "Властелин колец: Братство кольца",
+      "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "durationMin": 178,
+      "director": "Питер Джексон",
+      "cast": [
+        "Элайджа Вуд",
+        "Иэн Маккеллен",
+        "Шон Эстин"
+      ],
+      "country": "США / Новая Зеландия",
+      "ageRating": 12,
+      "genres": [
+        "Драма",
+        "Приключения",
+        "Боевик"
+      ],
+      "tags": [
+        "средиземье",
+        "эпос",
+        "экспедиция",
+        "магия",
+        "кинопоиск"
+      ],
+      "popularity": 0.95,
+      "freshness": 0.72,
+      "imdbRating": 8.9,
+      "synopsis": "Фродо Бэггинс отправляется спасать Средиземье. Первая часть культовой фэнтези-трилогии Питера Джексона",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/328.jpg",
+      "artStyle": {
+        "bgGradient": "from-sky-950 via-slate-900 to-indigo-950",
+        "accentColor": "#0EA5E9",
+        "motif": "horizon"
+      },
+      "latentFactors": [
+        0.68,
+        0.22,
+        0.45,
+        0.94,
+        0.96,
+        0.48
+      ],
+      "trailerUrl": "/api/v1/kinopoisk/trailer/328/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m5",
+      "kinopoiskId": 301,
+      "title": "Матрица",
+      "originalTitle": "The Matrix",
+      "year": 1999,
+      "durationMin": 136,
+      "director": "Лана Вачовски",
+      "cast": [
+        "Киану Ривз",
+        "Лоренс Фишбёрн",
+        "Кэрри-Энн Мосс"
+      ],
+      "country": "США / Австралия",
+      "ageRating": 16,
+      "genres": [
+        "Фантастика",
+        "Боевик"
+      ],
+      "tags": [
+        "киберпанк",
+        "виртуальная реальность",
+        "искусственный интеллект",
+        "кинопоиск"
+      ],
+      "popularity": 0.94,
+      "freshness": 0.7,
+      "imdbRating": 8.7,
+      "synopsis": "Хакер Нео узнает, что его мир — виртуальный. Выдающийся экшен, доказавший, что зрелищное кино может быть умным",
+      "artStyle": {
+        "bgGradient": "from-emerald-950 via-slate-950 to-black",
+        "accentColor": "#10B981",
+        "motif": "grid"
+      },
+      "latentFactors": [
+        0.95,
+        0.58,
+        0.34,
+        0.88,
+        0.92,
+        0.52
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/301.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/301/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m6",
+      "kinopoiskId": 389,
+      "title": "Леон",
+      "originalTitle": "Léon",
+      "year": 1994,
+      "durationMin": 133,
+      "director": "Люк Бессон",
+      "cast": [
+        "Жан Рено",
+        "Натали Портман",
+        "Гари Олдман"
+      ],
+      "country": "США / Франция",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Драма",
+        "Криминал"
+      ],
+      "tags": [
+        "нью-йорк",
+        "драма",
+        "наёмник",
+        "культовое кино",
+        "кинопоиск"
+      ],
+      "popularity": 0.92,
+      "freshness": 0.61,
+      "imdbRating": 8.5,
+      "synopsis": "Осиротевшая девочка становится напарницей наемного убийцы. Культовый триллер с Жаном Рено и Натали Портман",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-neutral-900 to-stone-950",
+        "accentColor": "#F59E0B",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.12,
+        0.84,
+        0.78,
+        0.72,
+        0.88,
+        0.72
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/389.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/389/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m7",
+      "kinopoiskId": 435,
+      "title": "Зеленая миля",
+      "originalTitle": "The Green Mile",
+      "year": 1999,
+      "durationMin": 189,
+      "director": "Фрэнк Дарабонт",
+      "cast": [
+        "Том Хэнкс",
+        "Дэвид Морс",
+        "Бонни Хант"
+      ],
+      "country": "США",
+      "ageRating": 16,
+      "genres": [
+        "Драма",
+        "Криминал",
+        "Фэнтези"
+      ],
+      "tags": [
+        "экранизация кинга",
+        "чудо",
+        "справедливость",
+        "драма",
+        "кинопоиск"
+      ],
+      "popularity": 0.98,
+      "freshness": 0.65,
+      "imdbRating": 8.6,
+      "synopsis": "В тюрьме для смертников появляется заключенный с божественным даром. Мистическая драма по роману Стивена Кинга",
+      "artStyle": {
+        "bgGradient": "from-stone-900 via-emerald-950 to-zinc-950",
+        "accentColor": "#22C55E",
+        "motif": "monolith"
+      },
+      "latentFactors": [
+        0.24,
+        0.34,
+        0.97,
+        0.14,
+        0.95,
+        0.78
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/435.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/435/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m8",
+      "kinopoiskId": 447301,
+      "title": "Начало",
+      "originalTitle": "Inception",
+      "year": 2010,
+      "durationMin": 148,
+      "director": "Кристофер Нолан",
+      "cast": [
+        "Леонардо ДиКаприо",
+        "Джозеф Гордон-Левитт",
+        "Эллиот Пейдж"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 12,
+      "genres": [
+        "Триллер",
+        "Драма",
+        "Детектив"
+      ],
+      "tags": [
+        "сны",
+        "ограбление",
+        "многослойный сюжет",
+        "IMAX",
+        "кинопоиск"
+      ],
+      "popularity": 0.96,
+      "freshness": 0.84,
+      "imdbRating": 8.8,
+      "synopsis": "Профессиональные воры внедряются в сон наследника огромной империи. Фантастический боевик Кристофера Нолана",
+      "artStyle": {
+        "bgGradient": "from-blue-950 via-slate-950 to-zinc-950",
+        "accentColor": "#3B82F6",
+        "motif": "spiral"
+      },
+      "latentFactors": [
+        0.92,
+        0.78,
+        0.36,
+        0.86,
+        0.96,
+        0.45
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/447301.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/447301/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m9",
+      "kinopoiskId": 397667,
+      "title": "Остров проклятых",
+      "originalTitle": "Shutter Island",
+      "year": 2009,
+      "durationMin": 138,
+      "director": "Мартин Скорсезе",
+      "cast": [
+        "Леонардо ДиКаприо",
+        "Марк Руффало",
+        "Бен Кингсли"
+      ],
+      "country": "США / Канада",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Драма",
+        "Детектив"
+      ],
+      "tags": [
+        "остров",
+        "твист",
+        "психология",
+        "расследование",
+        "кинопоиск"
+      ],
+      "popularity": 0.9,
+      "freshness": 0.8,
+      "imdbRating": 8.2,
+      "synopsis": "Двое приставов расследуют побег пациентки из мрачной психбольницы. Параноидальный триллер с Леонардо ДиКаприо",
+      "artStyle": {
+        "bgGradient": "from-slate-950 via-teal-950 to-slate-900",
+        "accentColor": "#14B8A6",
+        "motif": "waves"
+      },
+      "latentFactors": [
+        0.16,
+        0.94,
+        0.72,
+        0.24,
+        0.88,
+        0.74
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/397667.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/397667/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m10",
+      "kinopoiskId": 476,
+      "title": "Назад в будущее",
+      "originalTitle": "Back to the Future",
+      "year": 1985,
+      "durationMin": 116,
+      "director": "Роберт Земекис",
+      "cast": [
+        "Майкл Дж. Фокс",
+        "Кристофер Ллойд",
+        "Лиа Томпсон"
+      ],
+      "country": "США",
+      "ageRating": 12,
+      "genres": [
+        "Фантастика",
+        "Приключения",
+        "Комедия"
+      ],
+      "tags": [
+        "путешествие во времени",
+        "делориан",
+        "классика",
+        "семейное кино",
+        "кинопоиск"
+      ],
+      "popularity": 0.93,
+      "freshness": 0.56,
+      "imdbRating": 8.5,
+      "synopsis": "Безумный ученый и 17-летний оболтус тестируют машину времени, наводя шороху в 1950-х. Классика кинофантастики",
+      "artStyle": {
+        "bgGradient": "from-amber-950 via-slate-950 to-blue-950",
+        "accentColor": "#F59E0B",
+        "motif": "orbit"
+      },
+      "latentFactors": [
+        0.85,
+        0.14,
+        0.42,
+        0.82,
+        0.93,
+        0.35
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/476.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/476/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m11",
+      "kinopoiskId": 535341,
+      "title": "1+1",
+      "originalTitle": "Intouchables",
+      "year": 2011,
+      "durationMin": 112,
+      "director": "Оливье Накаш",
+      "cast": [
+        "Франсуа Клюзе",
+        "Омар Си",
+        "Анн Ле Ни"
+      ],
+      "country": "Франция",
+      "ageRating": 16,
+      "genres": [
+        "Драма",
+        "Комедия"
+      ],
+      "tags": [
+        "дружба",
+        "музыка",
+        "вдохновение",
+        "французское кино",
+        "кинопоиск"
+      ],
+      "popularity": 0.95,
+      "freshness": 0.76,
+      "imdbRating": 8.5,
+      "synopsis": "Аристократ на коляске нанимает в сиделки бывшего заключенного. Искрометная французская комедия с Омаром Си",
+      "artStyle": {
+        "bgGradient": "from-amber-950 via-stone-900 to-zinc-950",
+        "accentColor": "#F2B705",
+        "motif": "prism"
+      },
+      "latentFactors": [
+        0.06,
+        0.1,
+        0.94,
+        0.18,
+        0.92,
+        0.76
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/535341.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/535341/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m12",
+      "kinopoiskId": 3498,
+      "title": "Властелин колец: Возвращение короля",
+      "originalTitle": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "durationMin": 201,
+      "director": "Питер Джексон",
+      "cast": [
+        "Элайджа Вуд",
+        "Вигго Мортенсен",
+        "Шон Эстин"
+      ],
+      "country": "США / Новая Зеландия",
+      "ageRating": 12,
+      "genres": [
+        "Драма",
+        "Приключения",
+        "Боевик"
+      ],
+      "tags": [
+        "финал трилогии",
+        "эпос",
+        "битва",
+        "экспедиция",
+        "кинопоиск"
+      ],
+      "popularity": 0.94,
+      "freshness": 0.71,
+      "imdbRating": 9,
+      "synopsis": "Арагорн штурмует Мордор, а Фродо устал бороться с чарами кольца. Эффектный финал саги, собравший 11 «Оскаров»",
+      "artStyle": {
+        "bgGradient": "from-slate-900 via-sky-950 to-slate-950",
+        "accentColor": "#38BDF8",
+        "motif": "horizon"
+      },
+      "latentFactors": [
+        0.66,
+        0.24,
+        0.5,
+        0.96,
+        0.95,
+        0.46
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/3498.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/3498/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m13",
+      "kinopoiskId": 409424,
+      "title": "Дюна",
+      "originalTitle": "Dune: Part One",
+      "year": 2021,
+      "durationMin": 155,
+      "director": "Дени Вильнёв",
+      "cast": [
+        "Тимоти Шаламе",
+        "Ребекка Фергюсон",
+        "Оскар Айзек"
+      ],
+      "country": "США / Канада",
+      "ageRating": 12,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Приключения"
+      ],
+      "tags": [
+        "арракис",
+        "космос",
+        "эпос",
+        "IMAX",
+        "кинопоиск"
+      ],
+      "popularity": 0.91,
+      "freshness": 0.94,
+      "imdbRating": 8,
+      "synopsis": "Атрейдесы прибывают на планету, где им никто не рад. Фантастический эпос Дени Вильнёва с шестью «Оскарами»",
+      "artStyle": {
+        "bgGradient": "from-amber-950 via-stone-950 to-zinc-950",
+        "accentColor": "#D97706",
+        "motif": "orbit"
+      },
+      "latentFactors": [
+        0.94,
+        0.35,
+        0.55,
+        0.78,
+        0.9,
+        0.64
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/409424.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/409424/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m14",
+      "kinopoiskId": 41519,
+      "title": "Брат",
+      "originalTitle": "Брат",
+      "year": 1997,
+      "durationMin": 96,
+      "director": "Алексей Балабанов",
+      "cast": [
+        "Сергей Бодров мл.",
+        "Виктор Сухоруков",
+        "Светлана Письмиченко"
+      ],
+      "country": "Россия",
+      "ageRating": 18,
+      "genres": [
+        "Драма",
+        "Криминал",
+        "Боевик"
+      ],
+      "tags": [
+        "петербург",
+        "рок-музыка",
+        "российское кино",
+        "культ",
+        "кинопоиск"
+      ],
+      "popularity": 0.93,
+      "freshness": 0.66,
+      "imdbRating": 7.7,
+      "synopsis": "Дембель Данила Багров защищает слабых в Петербурге 1990-х. Фильм, сделавший Сергея Бодрова народным героем",
+      "artStyle": {
+        "bgGradient": "from-zinc-950 via-slate-900 to-stone-950",
+        "accentColor": "#94A3B8",
+        "motif": "monolith"
+      },
+      "latentFactors": [
+        0.08,
+        0.72,
+        0.88,
+        0.62,
+        0.89,
+        0.82
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/41519.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/41519/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m15",
+      "kinopoiskId": 342,
+      "title": "Криминальное чтиво",
+      "originalTitle": "Pulp Fiction",
+      "year": 1994,
+      "durationMin": 154,
+      "director": "Квентин Тарантино",
+      "cast": [
+        "Джон Траволта",
+        "Сэмюэл Л. Джексон",
+        "Брюс Уиллис"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Драма",
+        "Криминал"
+      ],
+      "tags": [
+        "нелинейный сюжет",
+        "диалоги",
+        "культовое кино",
+        "оскар",
+        "кинопоиск"
+      ],
+      "popularity": 0.95,
+      "freshness": 0.65,
+      "imdbRating": 8.8,
+      "synopsis": "Несколько связанных историй из жизни бандитов. Шедевр Квентина Тарантино, который изменил мировое кино",
+      "artStyle": {
+        "bgGradient": "from-stone-950 via-zinc-900 to-neutral-950",
+        "accentColor": "#EAB308",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.14,
+        0.88,
+        0.68,
+        0.56,
+        0.94,
+        0.8
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/342.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/342/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "m16",
+      "kinopoiskId": 448,
+      "title": "Форрест Гамп",
+      "originalTitle": "Forrest Gump",
+      "year": 1994,
+      "durationMin": 142,
+      "director": "Роберт Земекис",
+      "cast": [
+        "Том Хэнкс",
+        "Робин Райт",
+        "Салли Филд"
+      ],
+      "country": "США",
+      "ageRating": 12,
+      "genres": [
+        "Драма",
+        "Мелодрама",
+        "Комедия"
+      ],
+      "tags": [
+        "история",
+        "вдохновение",
+        "жизненный путь",
+        "оскар",
+        "кинопоиск"
+      ],
+      "popularity": 0.97,
+      "freshness": 0.66,
+      "imdbRating": 8.8,
+      "synopsis": "Полувековая история США глазами чудака из Алабамы. Абсолютная классика Роберта Земекиса с Томом Хэнксом",
+      "artStyle": {
+        "bgGradient": "from-indigo-950 via-slate-900 to-stone-950",
+        "accentColor": "#38BDF8",
+        "motif": "waves"
+      },
+      "latentFactors": [
+        0.12,
+        0.14,
+        0.95,
+        0.3,
+        0.96,
+        0.72
+      ],
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/448.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/448/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET"
+    },
+    {
+      "id": "kp_13482500",
+      "kinopoiskId": 13482500,
+      "title": "Мазерати",
+      "originalTitle": "Maserati: The Brothers",
+      "year": 2026,
+      "durationMin": 118,
+      "director": "Роберт Мореско",
+      "cast": [
+        "Микеле Морроне",
+        "Сальваторе Эспозито",
+        "Лео Феррари"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Драма",
+        "Биография",
+        "Спорт"
+      ],
+      "tags": [
+        "драма",
+        "биография",
+        "спорт",
+        "кинопоиск"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами автоспорта, как Ferrari и Lamborghini.",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13482500.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/13482500/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.86,
+        0.88,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_14001130",
+      "kinopoiskId": 14001130,
+      "title": "Увидеть всё",
+      "originalTitle": "You Can See Everything",
+      "year": 2026,
+      "durationMin": 174,
+      "director": "Нэйтан Филдер",
+      "cast": [
+        "Элизабет Холмс",
+        "Нэйтан Филдер",
+        "Аманда Сайфред"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Биография",
+        "Документальный"
+      ],
+      "tags": [
+        "биография",
+        "документальный",
+        "кинопоиск"
+      ],
+      "popularity": 0.9,
+      "freshness": 0.99,
+      "imdbRating": 9,
+      "synopsis": "Кто она — гений, мошенница или жертва? Док-сенсация, который перевернёт ваше представление о реальности",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14001130.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/14001130/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.86,
+        0.2,
+        0.9,
+        0.82
+      ]
+    },
+    {
+      "id": "kp_1289334",
+      "kinopoiskId": 1289334,
+      "title": "Голодные игры: Баллада о змеях и певчих птицах",
+      "originalTitle": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "year": 2023,
+      "durationMin": 157,
+      "director": "Кинопоиск",
+      "cast": [
+        "Актёрский состав Кинопоиска"
+      ],
+      "country": "США / Канада",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Драма",
+        "Фантастика"
+      ],
+      "tags": [
+        "триллер",
+        "драма",
+        "фантастика",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.6599999999999999,
+      "freshness": 0.8200000000000001,
+      "imdbRating": 6.6,
+      "synopsis": "Как опальный дворянин превратился в тирана? Предыстория Кориолана Сноу — главного злодея фэнтези-антиутопии",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1289334.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/1289334/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.88,
+        0.86,
+        0.2,
+        0.6599999999999999,
+        0.82
+      ]
+    },
+    {
+      "id": "kp_628328",
+      "kinopoiskId": 628328,
+      "title": "Ведьмин лес",
+      "originalTitle": "Wildwood",
+      "year": 2026,
+      "durationMin": 130,
+      "director": "Трэвис Найт",
+      "cast": [
+        "Кэри Маллиган",
+        "Танту Кардинал",
+        "Марк Ивэн Джексон"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 6,
+      "genres": [
+        "Приключения",
+        "Фэнтези",
+        "Мультфильм"
+      ],
+      "tags": [
+        "приключения",
+        "фэнтези",
+        "мультфильм",
+        "кинопоиск"
+      ],
+      "popularity": 0.86,
+      "freshness": 0.99,
+      "imdbRating": 8.6,
+      "synopsis": "Прю отправляется в заколдованную чащу, чтобы найти брата. Анимация от создателей «Коралины в Стране Кошмаров»",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/628328.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/628328/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.22,
+        0.3,
+        0.88,
+        0.86,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_9834156",
+      "kinopoiskId": 9834156,
+      "title": "Скрудж",
+      "originalTitle": "Ebenezer",
+      "year": 2026,
+      "durationMin": 116,
+      "director": "Тай Уэст",
+      "cast": [
+        "Джонни Депп",
+        "Руперт Гринт",
+        "Иэн Маккеллен"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 16,
+      "genres": [
+        "Драма",
+        "Фэнтези",
+        "Комедия"
+      ],
+      "tags": [
+        "драма",
+        "фэнтези",
+        "комедия",
+        "кинопоиск"
+      ],
+      "popularity": 0.72,
+      "freshness": 0.99,
+      "imdbRating": 7.2,
+      "synopsis": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9834156.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/9834156/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.22,
+        0.86,
+        0.2,
+        0.72,
+        0.82
+      ]
+    },
+    {
+      "id": "kp_361",
+      "kinopoiskId": 361,
+      "title": "Бойцовский клуб",
+      "originalTitle": "Fight Club",
+      "year": 1999,
+      "durationMin": 139,
+      "director": "Дэвид Финчер",
+      "cast": [
+        "Эдвард Нортон",
+        "Брэд Питт",
+        "Хелена Бонем Картер"
+      ],
+      "country": "США / Германия",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Драма",
+        "Криминал"
+      ],
+      "tags": [
+        "триллер",
+        "драма",
+        "криминал",
+        "кинопоиск"
+      ],
+      "popularity": 0.8800000000000001,
+      "freshness": 0.25,
+      "imdbRating": 8.8,
+      "synopsis": "Бессонница, драки и мыло. Контркультурный шедевр Дэвида Финчера, который можно пересматривать бесконечно",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/361.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/361/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.88,
+        0.86,
+        0.2,
+        0.8800000000000001,
+        0.82
+      ]
+    },
+    {
+      "id": "kp_444",
+      "kinopoiskId": 444,
+      "title": "Терминатор 2: Судный день",
+      "originalTitle": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "durationMin": 137,
+      "director": "Кинопоиск",
+      "cast": [
+        "Актёрский состав Кинопоиска"
+      ],
+      "country": "США / Франция",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Фантастика",
+        "Боевик"
+      ],
+      "tags": [
+        "триллер",
+        "фантастика",
+        "боевик",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.86,
+      "freshness": 0.25,
+      "imdbRating": 8.6,
+      "synopsis": "Жидкий киборг, ядерный апокалипсис и культовое «Hasta la vista, baby». Бессмертный шедевр Джеймса Кэмерона",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/444.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/444/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.88,
+        0.3,
+        0.88,
+        0.86,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_12082237",
+      "kinopoiskId": 12082237,
+      "title": "Очень сказочные дела",
+      "originalTitle": "Очень сказочные дела",
+      "year": 2026,
+      "durationMin": 118,
+      "director": "Миша Семичев",
+      "cast": [
+        "Тимур Батрутдинов",
+        "Андрей Гайдулян",
+        "Филипп Киркоров"
+      ],
+      "country": "Россия",
+      "ageRating": 16,
+      "genres": [
+        "Фэнтези",
+        "Комедия"
+      ],
+      "tags": [
+        "фэнтези",
+        "комедия",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "Все жители Тридевятого царства сходят с ума по трём славным богатырям. Их битвы — как рок-концерты: собирают толпы фанатов, мерч продаётся на каждом углу, а быть похожими на кумиров мечтают все дети. В их числе — сорокалетний Елемеля, простоватый и неуклюжий парень, а по совместительству президент фан-клуба «Трёх богатырей», где, кроме него, состоят ещё три ребёнка. На царском пиру, пытаясь пробиться поближе к своим кумирам, Елемеля случайно срывает богатырям секретную операцию по поимке Кощея Бедросовича. Кощей исчезает вместе с царской дочкой. Теперь Елемелю презирают все: народ, царь, его собственный фан-клуб — но главное, он разочаровал своих кумиров. Чтобы всё исправить, Елемеля вместе с болтливым гусляром Алёшкой отправляется в долгий путь в Кощееву изнанку. Их ждут Баба Яга, которая продаёт избушку на курьих ножках, водное царство с обворожительной русалкой, предлагающей стать морским владыкой и банда Соловья-разбойника с инфоцыганским табором.",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12082237.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/12082237/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.22,
+        0.3,
+        0.2,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_468581",
+      "kinopoiskId": 468581,
+      "title": "Голодные игры",
+      "originalTitle": "The Hunger Games",
+      "year": 2012,
+      "durationMin": 142,
+      "director": "Гэри Росс",
+      "cast": [
+        "Дженнифер Лоуренс",
+        "Джош Хатчерсон",
+        "Лиам Хемсворт"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Фантастика",
+        "Приключения"
+      ],
+      "tags": [
+        "триллер",
+        "фантастика",
+        "приключения",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.72,
+      "freshness": 0.25,
+      "imdbRating": 7.2,
+      "synopsis": "Китнисс участвует в играх на выживание, чтобы спасти сестру. Фантастическая антиутопия с Дженнифер Лоуренс",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468581.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/468581/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.88,
+        0.3,
+        0.88,
+        0.72,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_6385370",
+      "kinopoiskId": 6385370,
+      "title": "Одиссея",
+      "originalTitle": "The Odyssey",
+      "year": 2026,
+      "durationMin": 172,
+      "director": "Кристофер Нолан",
+      "cast": [
+        "Мэтт Дэймон",
+        "Том Холланд",
+        "Энн Хэтэуэй"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 18,
+      "genres": [
+        "Приключения",
+        "Боевик",
+        "Фэнтези"
+      ],
+      "tags": [
+        "приключения",
+        "боевик",
+        "фэнтези",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.8400000000000001,
+      "freshness": 0.99,
+      "imdbRating": 8.4,
+      "synopsis": "Его путь домой — величайшая история на свете. Мэтт Дэймон и Том Холланд в новом шедевре Кристофера Нолана",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6385370.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/6385370/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.22,
+        0.3,
+        0.88,
+        0.8400000000000001,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_11474234",
+      "kinopoiskId": 11474234,
+      "title": "Ёлки 13",
+      "originalTitle": "Ёлки 13",
+      "year": 2026,
+      "durationMin": 118,
+      "director": "Жора Крыжовников",
+      "cast": [
+        "Сергей Бурунов",
+        "Валентина Ляпина",
+        "Александр Шепс"
+      ],
+      "country": "Россия",
+      "ageRating": 12,
+      "genres": [
+        "Комедия",
+        "Семейный"
+      ],
+      "tags": [
+        "комедия",
+        "семейный",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства безответны, судьба раз за разом сталкивает их друг с другом, заставляя раскрыть свои секреты.\nВ свой десятый день рождения Даша готовит подарки для друзей, печёт вместе с бабушкой торт и с нетерпением ждёт гостей. Но один за другим все отказываются прийти, оставляя девочку наедине с болью и разочарованием. Искреннее видео, записанное в минуту отчаяния, неожиданно запускает цепочку событий, которая выходит далеко за пределы её маленького города. Тысячи незнакомых людей приходят на помощь, чтобы подарить ей главное чудо — поддержку, способную связать между собой совершенно чужие сердца. Пока вся страна помогает Даше, она приходит на помощь такому же одинокому мужчине.",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11474234.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/11474234/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.3,
+        0.2,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_7378605",
+      "kinopoiskId": 7378605,
+      "title": "Обитель зла",
+      "originalTitle": "Resident Evil",
+      "year": 2026,
+      "durationMin": 90,
+      "director": "Зак Креггер",
+      "cast": [
+        "Остин Абрамс",
+        "Зак Черри",
+        "Кали Реис"
+      ],
+      "country": "США / Франция",
+      "ageRating": 18,
+      "genres": [
+        "Боевик",
+        "Комедия",
+        "Ужасы"
+      ],
+      "tags": [
+        "боевик",
+        "комедия",
+        "ужасы",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.74,
+      "freshness": 0.99,
+      "imdbRating": 7.4,
+      "synopsis": "Курьер везёт посылку в Раккун-Сити, где обитают зомби. Стремительный и остроумный хоррор режиссёра «Орудий»",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7378605.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/7378605/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.88,
+        0.3,
+        0.88,
+        0.74,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_602373",
+      "kinopoiskId": 602373,
+      "title": "Голодные игры: И вспыхнет пламя",
+      "originalTitle": "The Hunger Games: Catching Fire",
+      "year": 2013,
+      "durationMin": 146,
+      "director": "Фрэнсис Лоуренс",
+      "cast": [
+        "Дженнифер Лоуренс",
+        "Джош Хатчерсон",
+        "Лиам Хемсворт"
+      ],
+      "country": "США",
+      "ageRating": 18,
+      "genres": [
+        "Триллер",
+        "Фантастика",
+        "Приключения"
+      ],
+      "tags": [
+        "триллер",
+        "фантастика",
+        "приключения",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.25,
+      "imdbRating": 7.5,
+      "synopsis": "Победительница игр оказывается в центре политических интриг. Вторая часть блокбастера с роскошными костюмами",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/602373.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/602373/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.88,
+        0.3,
+        0.88,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_1143242",
+      "kinopoiskId": 1143242,
+      "title": "Джентльмены",
+      "originalTitle": "The Gentlemen",
+      "year": 2019,
+      "durationMin": 113,
+      "director": "Гай Ричи",
+      "cast": [
+        "Мэттью Макконахи",
+        "Чарли Ханнэм",
+        "Генри Голдинг"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 18,
+      "genres": [
+        "Криминал",
+        "Боевик",
+        "Комедия"
+      ],
+      "tags": [
+        "криминал",
+        "боевик",
+        "комедия",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.78,
+      "freshness": 0.5800000000000001,
+      "imdbRating": 7.8,
+      "synopsis": "Гангстеры всех мастей делят нелегальный бизнес. Закрученная экшен-комедия Гая Ричи с Мэттью Макконахи",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1143242.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/1143242/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.88,
+        0.3,
+        0.88,
+        0.78,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_312",
+      "kinopoiskId": 312,
+      "title": "Властелин колец: Две крепости",
+      "originalTitle": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "durationMin": 179,
+      "director": "Питер Джексон",
+      "cast": [
+        "Элайджа Вуд",
+        "Иэн Маккеллен",
+        "Вигго Мортенсен"
+      ],
+      "country": "США / Новая Зеландия",
+      "ageRating": 18,
+      "genres": [
+        "Драма",
+        "Приключения",
+        "Боевик"
+      ],
+      "tags": [
+        "драма",
+        "приключения",
+        "боевик",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.8800000000000001,
+      "freshness": 0.25,
+      "imdbRating": 8.8,
+      "synopsis": "Голлум ведет хоббитов в Мордор, а великие армии готовятся к битве. Вторая часть трилогии, два «Оскара»",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/312.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/312/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.86,
+        0.88,
+        0.8800000000000001,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_10919588",
+      "kinopoiskId": 10919588,
+      "title": "Зима в Простоквашино",
+      "originalTitle": "Зима в Простоквашино",
+      "year": 2026,
+      "durationMin": 90,
+      "director": "Сарик Андреасян",
+      "cast": [
+        "Роман Панков",
+        "Иван Охлобыстин",
+        "Павел Прилучный"
+      ],
+      "country": "Россия",
+      "ageRating": 6,
+      "genres": [
+        "Приключения",
+        "Семейный"
+      ],
+      "tags": [
+        "приключения",
+        "семейный",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "В Простоквашино наступила зима, но холодно не только на улице: Матроскин и Шарик поссорились и разделили дом, а в семье Дяди Фёдора назревают свои проблемы. Чтобы помирить друзей и собрать всех вместе на Новый год, Дядя Фёдор отправляется в деревню. Тем временем в Простоквашино съезжаются его родители и почтальоны из разных уголков страны, и каждому из них предстоит преодолеть собственные трудности. В канун праздника всем придется разобраться в старых обидах и вспомнить, что самое главное — быть рядом с теми, кого любишь.",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10919588.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/10919588/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.3,
+        0.88,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_6712328",
+      "kinopoiskId": 6712328,
+      "title": "Клэйфейс",
+      "originalTitle": "Clayface",
+      "year": 2026,
+      "durationMin": 108,
+      "director": "Джеймс Уоткинс",
+      "cast": [
+        "Том Рис Харрис",
+        "Руби Сиа",
+        "Наоми Аки"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 18,
+      "genres": [
+        "Фантастика",
+        "Боевик"
+      ],
+      "tags": [
+        "фантастика",
+        "боевик",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.75,
+      "freshness": 0.99,
+      "imdbRating": 7.5,
+      "synopsis": "На что пойдёт актёр, потерявший лицо и карьеру? Боди-хоррор DC, объединивший «Джокера» и «Субстанцию»",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6712328.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/6712328/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.88,
+        0.22,
+        0.3,
+        0.88,
+        0.75,
+        0.38
+      ]
+    },
+    {
+      "id": "kp_5494049",
+      "kinopoiskId": 5494049,
+      "title": "Человек-паук: Новый день",
+      "originalTitle": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "durationMin": 150,
+      "director": "Дестин Дэниел Креттон",
+      "cast": [
+        "Том Холланд",
+        "Зендея",
+        "Сэди Синк"
+      ],
+      "country": "США / Великобритания",
+      "ageRating": 16,
+      "genres": [
+        "Приключения",
+        "Боевик"
+      ],
+      "tags": [
+        "приключения",
+        "боевик",
+        "кинопоиск",
+        "трейлер"
+      ],
+      "popularity": 0.79,
+      "freshness": 0.99,
+      "imdbRating": 7.9,
+      "synopsis": "Питер Паркер возвращается после заклинания Доктора Стрэнджа. Кассовый суперхит с Томом Холландом и Зендеей",
+      "posterUrl": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5494049.jpg",
+      "trailerUrl": "/api/v1/kinopoisk/trailer/5494049/master.m3u8",
+      "trailerSite": "KINOPOISK_WIDGET",
+      "artStyle": {
+        "bgGradient": "from-zinc-900 via-slate-900 to-black",
+        "accentColor": "#F2B705",
+        "motif": "frame"
+      },
+      "latentFactors": [
+        0.18,
+        0.22,
+        0.3,
+        0.88,
+        0.79,
+        0.38
+      ]
+    }
+  ],
+  "viewers": [
+    {
+      "id": "u_scifi",
+      "name": "Алексей (Фантастика и IMAX)",
+      "description": "Смотрит интеллектуальную фантастику, научные триллеры и крупнобюджетные экспедиции.",
+      "ageLimit": 18,
+      "subscriptionTier": "premium",
+      "preferredGenres": [
+        "Фантастика",
+        "Боевик"
+      ],
+      "ratings": {
+        "m1": 5,
+        "m5": 5,
+        "m8": 4
+      },
+      "watchProgress": {
+        "m1": 1,
+        "m5": 0.95,
+        "m8": 0.88
+      },
+      "watchlist": [
+        "m10",
+        "m13"
+      ],
+      "createdAt": "2026-09-12T10:00:00.000Z"
+    },
+    {
+      "id": "u_noir",
+      "name": "Мария (Нуар и детективы)",
+      "description": "Предпочитает скандинавский нуар, сложные расследования и психологические триллеры.",
+      "ageLimit": 18,
+      "subscriptionTier": "premium",
+      "preferredGenres": [
+        "Детектив",
+        "Триллер"
+      ],
+      "ratings": {
+        "m2": 5,
+        "m6": 5,
+        "m9": 4
+      },
+      "watchProgress": {
+        "m2": 1,
+        "m6": 1,
+        "m9": 0.82
+      },
+      "watchlist": [
+        "m15"
+      ],
+      "createdAt": "2026-10-03T14:20:00.000Z"
+    },
+    {
+      "id": "u_auteur",
+      "name": "Дмитрий (Авторское кино)",
+      "description": "Выбирает европейские камерные драмы, документальные ленты о музыке и архитектуре.",
+      "ageLimit": 16,
+      "subscriptionTier": "basic",
+      "preferredGenres": [
+        "Драма",
+        "Музыка"
+      ],
+      "ratings": {
+        "m3": 5,
+        "m7": 4,
+        "m11": 5
+      },
+      "watchProgress": {
+        "m3": 1,
+        "m7": 0.92,
+        "m11": 1
+      },
+      "watchlist": [
+        "m16"
+      ],
+      "createdAt": "2026-08-18T19:05:00.000Z"
+    },
+    {
+      "id": "u_cold",
+      "name": "Гость (Холодный старт)",
+      "description": "Новый профиль без истории просмотров — проверка работы Fallback-контура без персонализации.",
+      "ageLimit": 16,
+      "subscriptionTier": "basic",
+      "preferredGenres": [],
+      "ratings": {},
+      "watchProgress": {},
+      "watchlist": [],
+      "createdAt": "2026-12-07T08:00:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_seed_1",
+      "userId": "u_scifi",
+      "movieId": "m1",
+      "movieTitle": "Солярис: Горизонт памяти",
+      "action": "complete",
+      "value": 1,
+      "deviceType": "smart_tv",
+      "timestamp": "2026-12-08T02:48:00.065Z"
+    },
+    {
+      "id": "evt_seed_2",
+      "userId": "u_scifi",
+      "movieId": "m5",
+      "movieTitle": "Сигнал из точки Лагранжа",
+      "action": "rate",
+      "value": 5,
+      "deviceType": "web",
+      "timestamp": "2026-12-08T05:48:00.065Z"
+    }
+  ],
+  "catalogVersion": 2
+}
