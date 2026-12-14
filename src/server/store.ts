@@ -13,6 +13,11 @@ interface CinemaDatabase {
 const CURRENT_CATALOG_VERSION = 2;
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const DB_FILE = path.join(DATA_DIR, 'cinema_db.json');
+const READ_CANDIDATES = [
+  DB_FILE,
+  '/var/task/data/cinema_db.json',
+  path.resolve(process.cwd(), '..', 'data', 'cinema_db.json'),
+];
 
 let memoryDb: CinemaDatabase | null = null;
 
@@ -56,8 +61,9 @@ export function loadDatabase(): CinemaDatabase {
   if (memoryDb) return memoryDb;
 
   try {
-    if (fs.existsSync(DB_FILE)) {
-      const raw = fs.readFileSync(DB_FILE, 'utf-8');
+    const existingPath = READ_CANDIDATES.find(candidate => fs.existsSync(candidate));
+    if (existingPath) {
+      const raw = fs.readFileSync(existingPath, 'utf-8');
       const parsed = JSON.parse(raw) as CinemaDatabase;
       if (parsed && Array.isArray(parsed.movies) && Array.isArray(parsed.viewers)) {
         let changed = false;

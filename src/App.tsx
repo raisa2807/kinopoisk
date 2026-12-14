@@ -34,6 +34,7 @@ export default function App() {
 
   const [downloadingArchive, setDownloadingArchive] = useState(false);
   const [archiveError, setArchiveError] = useState<string | null>(null);
+  const [serverRuntime, setServerRuntime] = useState<'node' | 'netlify'>('node');
 
   const [movies, setMovies] = useState<Movie[]>([]);
   const [viewers, setViewers] = useState<ViewerProfile[]>([]);
@@ -70,10 +71,12 @@ export default function App() {
     const checkBackgroundSync = () => {
       void fetchKinopoiskStatus()
         .then(st => {
-          if (cancelled || !st.configured) return;
+          if (cancelled) return;
+          if (st.runtime) setServerRuntime(st.runtime);
+          if (!st.configured) return;
           if (st.syncing) {
             pollTimer = window.setTimeout(checkBackgroundSync, 1500);
-          } else {
+          } else if (st.runtime !== 'netlify') {
             void fetchMovies().then(fresh => {
               if (!cancelled) setMovies(fresh);
             });
@@ -378,14 +381,16 @@ export default function App() {
             >
               Отладка API
             </button>
-            <button
-              type="button"
-              onClick={() => void handleDownloadArchive()}
-              disabled={downloadingArchive}
-              className="font-medium text-amber-700 hover:underline disabled:opacity-50 dark:text-[#F2B705]"
-            >
-              {downloadingArchive ? 'Формирование архива...' : 'Скачать проект (.ZIP)'}
-            </button>
+            {serverRuntime !== 'netlify' && (
+              <button
+                type="button"
+                onClick={() => void handleDownloadArchive()}
+                disabled={downloadingArchive}
+                className="font-medium text-amber-700 hover:underline disabled:opacity-50 dark:text-[#F2B705]"
+              >
+                {downloadingArchive ? 'Формирование архива...' : 'Скачать проект (.ZIP)'}
+              </button>
+            )}
             {archiveError && (
               <span className="text-red-500">{archiveError}</span>
             )}
